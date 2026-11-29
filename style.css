@@ -7,3 +7,6 @@
 .hero-art{background:transparent}.art-caption{color:var(--muted);border-top-color:var(--line)}
 
 .hero-art{background:transparent;border-radius:0;overflow:visible;aspect-ratio:550/440}.hero-art img{display:block;width:100%;height:auto}
+
+/* Simplify the mobile header while retaining desktop contact access. */
+@media(max-width:680px){header .links .button{display:none}}
