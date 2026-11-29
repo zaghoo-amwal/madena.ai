@@ -1,6 +1,6 @@
 # Madena AI
 
-> An Arabic alignment lab developing Arabic datasets, legal AI evaluations, and reinforcement learning tasks.
+> An Arabic alignment lab building expert-evaluated Arabic datasets, reinforcement learning tasks, and legal evaluation suites for model post-training, reward modeling, and alignment.
 
 ## Website
 - [Madena AI](https://madena.ai/): Focus areas, research, and partnerships.
