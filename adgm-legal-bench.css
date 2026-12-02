@@ -33,3 +33,6 @@ body{margin:0}html{scroll-behavior:smooth} @media(prefers-reduced-motion:reduce)
 @media(max-width:800px){#madena-legal .ml-lab-intro{grid-template-columns:1fr;gap:28px}#madena-legal .ml-lab-copy{max-width:650px}}
 @media(max-width:480px){#madena-legal .ml-lab-hero{padding-top:45px}#madena-legal .ml-lab-sub{font-size:17px}#madena-legal .ml-lab-stats{padding:25px 0;grid-template-columns:1fr;gap:24px}#madena-legal .ml-lab-stats .ml-stat{border:0}#madena-legal .ml-lab-stats strong{font-size:46px}#madena-legal .ml-board{padding:22px 16px}#madena-legal .ml-board-label{font-size:15px}#madena-legal .ml-board-label>span:last-child{font-size:13px}#madena-legal .ml-board-label small{margin-left:3px}}
 
+
+/* Approved Twin Peaks brand mark. */
+#madena-legal img.ml-mark{display:block;object-fit:contain;border-radius:22%;flex-shrink:0;padding:0}

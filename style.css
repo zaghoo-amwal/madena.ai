@@ -10,3 +10,6 @@
 
 /* Simplify the mobile header while retaining desktop contact access. */
 @media(max-width:680px){header .links .button{display:none}}
+
+/* Approved Twin Peaks brand mark. */
+img.mark{display:block;object-fit:contain;border-radius:22%;flex-shrink:0}
