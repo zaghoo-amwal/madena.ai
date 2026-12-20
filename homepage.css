@@ -66,3 +66,7 @@ header{border:0}.nav{min-height:96px}.links{gap:30px}.links .button{padding:10px
 
 /* Keep the abstract hero visible on mobile without dominating the page. */
 @media(max-width:680px){.hero .hero-art{display:flex;width:100%;max-width:360px;height:180px;max-height:180px;aspect-ratio:auto;margin:26px auto 0;overflow:hidden}.hero .hero-art img{display:block;width:100%;height:100%;object-fit:contain}}
+
+/* Hero mesh: hide the static image until hero-motion.js swaps in the drawable SVG. */
+.hero-motion .hero-art img{visibility:hidden}
+.hero-art svg{display:block;width:100%;height:100%}
