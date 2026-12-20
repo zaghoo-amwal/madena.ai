@@ -83,3 +83,6 @@
 }
 
 .research-page .wrap{max-width:850px;padding-left:0;padding-right:0}.research-page .wide{max-width:980px}.research-page header.top{padding-top:64px}.research-page h1{font-family:var(--serif);font-weight:400;font-size:clamp(40px,5vw,66px);letter-spacing:-.045em;line-height:1.08}.research-page h2{font-family:var(--serif);font-weight:400;font-size:32px;letter-spacing:-.03em}.research-page h3{font-family:var(--sans)}.research-page .eyebrow{color:var(--muted)}.research-page th{background:#edf2ec}.research-page figure,.research-page .ex{border-radius:7px}.research-page footer{margin-top:48px;padding-top:24px}.research-page .eval-steps{padding-left:22px}.research-page .eval-steps li{margin-bottom:16px}.research-page .reading-links{display:flex;gap:24px;flex-wrap:wrap;margin-top:24px}.research-page .tablebox{max-width:100%}.research-page caption{text-align:left;font-size:14px;color:var(--muted);margin-bottom:12px}.research-page a:focus-visible{outline:3px solid var(--green);outline-offset:4px}@media(max-width:620px){.research-page header.top{padding-top:40px}.research-page h1{font-size:43px}.research-page .dek{font-size:18px}}
+
+/* Hide chart marks until chart-motion.js is ready to animate them. */
+.chart-motion #grids .cell,.chart-motion #dots circle{opacity:0}
